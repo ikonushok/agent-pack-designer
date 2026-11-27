@@ -24,7 +24,8 @@ Prefer source files over summaries:
 - architecture boundaries: source tree, module docs, ADRs, API specs;
 - commands: package scripts, Makefile, CI config, test docs;
 - existing agent rules: AGENTS.md, CLAUDE.md, .claude/agents;
-- release gates: CI, lint, tests, smoke checks, deployment docs.
+- release gates: CI, lint, tests, smoke checks, deployment docs;
+- competition signals: leaderboard, public/private split, submission format, metric contract — when present, apply [Competition Track](competition-track.md).
 
 Treat README/spec claims as intent. Before assigning L3-L5, cross-check requirements against relevant implementation and tests, report conflicts, and collect the evidence required by [Validation Levels](validation-levels.md). Do not treat source or test files as proof that commands passed.
 
@@ -37,6 +38,8 @@ Before choosing agents, list the project deliverables from source-of-truth files
 - optional, bonus, extra-credit, stretch, or additional task sections;
 - checklist tables, screenshots, etalon outputs, sample values, or expected review anchors;
 - explicit non-goals or skipped sections.
+
+For competition-track projects, the inventory also includes the deliverables defined in [Competition Track](competition-track.md): the leader-solution hypothesis table, the data-day EDA report set, the measurement protocol (noise floor, MDE, pre-registered acceptance rule), and the run manifest.
 
 Every deliverable must be handled in one of three ways:
 
@@ -67,6 +70,8 @@ Add an agent only when all are true:
 - it reduces risk or repeated context loading.
 
 Default to one primary workflow agent, `validation_reviewer.md`, and `task_spec_short.md`. Add one concrete risk or domain reviewer only when project evidence shows a recurring review need.
+
+For competition-track projects, the competition primary defined in [Competition Track](competition-track.md) replaces the generic primary agent. In mature projects, extend the existing primary role with the track duties instead of adding a duplicate competition role next to it.
 
 Classify every selected file:
 

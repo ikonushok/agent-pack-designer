@@ -15,6 +15,7 @@ REQUIRED_SKILL_FILES = [
     "VERSION",
     "agents/openai.yaml",
     "references/design-workflow.md",
+    "references/competition-track.md",
     "references/spec-discovery.md",
     "references/model-policy.md",
     "scripts/resolve_model_policy.py",

@@ -205,6 +205,7 @@ DESIGNER_REQUIRED_SKILL_FILES = [
     "SKILL.md",
     "agents/openai.yaml",
     "references/design-workflow.md",
+    "references/competition-track.md",
     "references/agent-quality-rubric.md",
     "references/validation-levels.md",
     "assets/starter-pack/AGENTS.md",

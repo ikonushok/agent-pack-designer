@@ -41,6 +41,7 @@ It helps produce:
 - one risk or domain reviewer only when a concrete recurring risk or review workflow justifies it.
 - [`agents/validation_reviewer.md`](agent-pack-designer/assets/starter-pack/agents/validation_reviewer.md) for evidence and validation claims.
 - [`agents/task_spec_short.md`](agent-pack-designer/assets/starter-pack/agents/task_spec_short.md) for non-trivial tasks.
+- for leaderboard-style ML competitions, a competition primary workflow agent that replaces the generic primary (see [competition track](agent-pack-designer/references/competition-track.md)).
 - optional extra agents only when current project evidence justifies them.
 
 ## How This Differs

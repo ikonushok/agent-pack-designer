@@ -338,6 +338,34 @@ class ProfileContractTests(unittest.TestCase):
 
             self.assertIn("missing required file: scripts/validate_skill.py", errors)
 
+    def test_designer_profile_requires_competition_track_reference(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            shutil.copytree(REPO_ROOT / "agent-pack-designer", root / "agent-pack-designer")
+            (root / "agent-pack-designer" / "references" / "competition-track.md").unlink()
+
+            errors, _warnings = validator.validate_skill_designer_repository(root, require_claude=True)
+
+            self.assertIn(
+                "missing required skill file: agent-pack-designer/references/competition-track.md",
+                errors,
+            )
+
+    def test_competition_track_guidance_is_discoverable(self) -> None:
+        reference = (REPO_ROOT / "agent-pack-designer/references/competition-track.md").read_text(
+            encoding="utf-8"
+        )
+        skill = (REPO_ROOT / "agent-pack-designer/SKILL.md").read_text(encoding="utf-8")
+        workflow = (REPO_ROOT / "agent-pack-designer/references/design-workflow.md").read_text(
+            encoding="utf-8"
+        )
+
+        for marker in ("leader", "noise floor", "MDE", "domain shift", "distillation", "Goal:", "Stop Rules"):
+            with self.subTest(marker=marker):
+                self.assertIn(marker, reference)
+        self.assertIn("references/competition-track.md", skill)
+        self.assertIn("competition-track.md", workflow)
+
     def test_designer_repository_rejects_generated_profile_but_allows_mature_audit(self) -> None:
         generated = validator.profile_applicability(REPO_ROOT, validator.PROFILE_GENERATED)
         mature = validator.profile_applicability(REPO_ROOT, validator.PROFILE_MATURE)

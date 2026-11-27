@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Add `references/competition-track.md`: a conditionally applied track for leaderboard-style ML competitions. It generalizes leader-first start, data-day EDA, model-family selection from the strongest raw signal, full-data scale budget, measurement discipline (noise floor, MDE, paired comparisons, pre-registered rules), domain shift as the main experiment, ensemble-from-day-1 with gated distillation, free-gains preflight, throughput strategy, public-leaderboard measurement discipline, and closure/journal audit, plus track stop signals and a generated-pack contract.
+- Update `SKILL.md` and `references/design-workflow.md`: detect competition signals, replace the generic primary agent with the competition primary for such projects, extend task spec and validation checklists only for competition packs, and revise existing roles in mature projects instead of adding duplicate roles. Generic plans such as "baseline → features → model → ensemble" are rejected as competition strategies.
+- Register the new reference in `scripts/validate_skill.py` and `scripts/validate_pack.py` required-file lists.
+- Add regression tests covering the required reference and discoverability of the competition guidance. Non-competition pack generation is unchanged; no version bump.
+
 ## v0.6.0 - 2026-10-12
 
 - Add optional task profiles and model/permission contracts to existing roles, routing and task specs without adding agents. Inherit permitted parent settings when assignment or reliable discovery is unavailable.
