@@ -11,12 +11,11 @@ Turn project context into a small, usable agent pack with explicit evidence.
 
 At the start of a task, read `VERSION` in this skill directory to identify the installed package version. Include that version in validation reports, audits, release-readiness assessments, and compatibility diagnosis when it helps trace the result. Do not add it to ordinary user-facing replies unless it is relevant.
 
-## Changes in 0.6.0
+## Changes in 0.7.0
 
-- Add optional role-level model profiles, account-scoped availability evidence, explicit user constraints and bounded fallback rules.
-- Separate model selection from permission intent and effective runtime enforcement across Claude Code, local Codex and hosted environments.
-- Add an offline resolver for supplied policy/catalog evidence; it proposes choices without discovering credentials, launching agents or changing settings.
-- Extend existing routing/task/review templates without adding roles. See [model policy](references/model-policy.md) for the contract, examples and validation limits; repository release notes preserve earlier changes.
+- Add a conditional competition track in [references/competition-track.md](references/competition-track.md) for leaderboard-style ML competitions: leader-first start, data-day EDA, model-family selection from the strongest raw signal, scale budget, measurement discipline, domain shift as the main experiment, ensemble-from-day-1 with gated distillation, free-gains preflight, throughput strategy, public-leaderboard discipline, and closure audit with track stop signals.
+- The competition primary replaces the generic primary agent for such projects; task spec and validation checklists extend only for competition packs; mature projects revise existing roles instead of adding duplicates.
+- Non-competition pack generation is unchanged. See repository release notes for earlier changes.
 
 ## Default Output Shape
 

@@ -2,10 +2,14 @@
 
 ## Unreleased
 
+## v0.7.0 - 2026-11-30
+
 - Add `references/competition-track.md`: a conditionally applied track for leaderboard-style ML competitions. It generalizes leader-first start, data-day EDA, model-family selection from the strongest raw signal, full-data scale budget, measurement discipline (noise floor, MDE, paired comparisons, pre-registered rules), domain shift as the main experiment, ensemble-from-day-1 with gated distillation, free-gains preflight, throughput strategy, public-leaderboard measurement discipline, and closure/journal audit, plus track stop signals and a generated-pack contract.
 - Update `SKILL.md` and `references/design-workflow.md`: detect competition signals, replace the generic primary agent with the competition primary for such projects, extend task spec and validation checklists only for competition packs, and revise existing roles in mature projects instead of adding duplicate roles. Generic plans such as "baseline → features → model → ensemble" are rejected as competition strategies.
 - Register the new reference in `scripts/validate_skill.py` and `scripts/validate_pack.py` required-file lists.
-- Add regression tests covering the required reference and discoverability of the competition guidance. Non-competition pack generation is unchanged; no version bump.
+- Add regression tests covering the required reference and discoverability of the competition guidance. Non-competition pack generation is unchanged.
+
+Validation: `python -m unittest discover -s tests` ran 49 tests on Windows/Python 3.12 with 48 passes, 2 symlink skips and 1 pre-existing path-separator failure documented since v0.5.0; use the Linux CI result for the repository's platform of record. `validate_skill.py`, the `skill-designer-repository` profile, release metadata, the publication-language scan and `git diff --check` also passed. One L3 exercise on a real leaderboard project is recorded in [the 0.7.0 evidence report](reports/validation/competition-track-0.7.0-2026-11-30.md). L4-L5 readiness is not claimed.
 
 ## v0.6.0 - 2026-10-12
 

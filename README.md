@@ -96,11 +96,11 @@ For a customer-facing audit report:
 
 ## Status
 
-Version: 0.6.0
+Version: 0.7.0
 
-Current release `v0.6.0`: optional model profiles, account-scoped availability evidence, bounded fallback and separate permission contracts.
+Current release `v0.7.0`: conditional competition track for leaderboard-style ML competitions, with the competition primary replacing the generic primary for such projects.
 
-Changes and validation for v0.6.0 are recorded in [the changelog](CHANGELOG.md#v060---2026-10-12). Validation evidence and remaining checks are recorded in [the version report](reports/validation/model-policy-0.6.0-2026-10-12.md). Existing project packs are not automatically migrated; native configuration, account access, model quality, quota and permission enforcement require runtime evidence.
+Changes and validation for v0.7.0 are recorded in [the changelog](CHANGELOG.md#v070---2026-11-30). Validation evidence and remaining checks are recorded in [the version report](reports/validation/competition-track-0.7.0-2026-11-30.md). Existing project packs are not automatically migrated; leaderboard outcomes, measurement quality and submission readiness require runtime evidence in the target project.
 
 Historical evidence for earlier versions is recorded in [`reports/validation/`](reports/validation/):
 
@@ -320,9 +320,9 @@ Public/installable skill files are kept in English. Russian validation reports a
 
 ## Release Notes
 
-0.6.0 is tagged as the model and permission policy update. See [the changelog](CHANGELOG.md#v060---2026-10-12) for the concrete changes and [validation evidence](reports/validation/model-policy-0.6.0-2026-10-12.md) for checks actually performed.
+0.7.0 is tagged as the competition track update. See [the changelog](CHANGELOG.md#v070---2026-11-30) for the concrete changes and [validation evidence](reports/validation/competition-track-0.7.0-2026-11-30.md) for checks actually performed.
 
-The update extends existing roles and task contracts with optional model profiles, current account-scoped discovery guidance, explicit constraints, bounded fallback and permission verification boundaries. The included resolver proposes choices from supplied evidence and keeps runtime verification unclaimed. No provider catalog is embedded, no new role is added, and existing packs are not automatically migrated. It retains the code, knowledge and artifact lifecycle contracts from 0.5.0.
+The update adds a conditionally applied competition track for leaderboard-style ML competitions and the guidance to detect it. For competition projects, the generated pack uses a competition primary agent instead of the generic primary, with task spec and validation checklist extensions scoped to the track. No new CLI, validation profile or unconditional role is added, non-competition pack generation is unchanged, and existing packs are not automatically migrated. It retains the model and permission contracts from 0.6.0 and the code, knowledge and artifact lifecycle contracts from 0.5.0.
 
 Remaining post-0.3 work:
 
